@@ -1,0 +1,85 @@
+Grade B
+Username khaali hai
+Empty array bhi truthy hai
+Entry allowed
+Aaj working day hai
+grade: B
+Test passed (&& se print hua)
+Firefox engine
+Weekend
+one
+two (break nahi tha, isliye ye bhi chala)
+no match: switch strict equality (===) use karta hai
+for: 1
+for: 2
+for: 3
+while: 1
+while: 2
+while: 3
+do-while ek baar chala, d = 10
+odd: 1
+odd: 3
+odd: 5
+odd: 7
+sum 1..5: 15
+*
+**
+***
+found at 2 2
+3 chromium webkit
+[ 'chromium', 'firefox', 'webkit', 'edge' ]
+for...of: chromium
+for...of: firefox
+for...of: webkit
+for...of: edge
+char: Q
+char: A
+0 chromium
+1 firefox
+2 webkit
+3 edge
+name => Login
+status => passed
+time => 120
+for...in index type: string
+for...in index type: string
+[ 'name', 'status', 'time' ] [ 'Login', 'passed', 120 ]
+name Login
+status passed
+time 120
+5
+12
+6
+25 Hello, QA! Hi 5 { name: 'Raj', active: true }
+1 undefined
+1 2
+harender logged in as guest
+admin logged in as manager
+x logged in as null
+10
+3
+undefined
+2 9
+callback chala
+callback chala
+2
+9
+IIFE: define hote hi chal gaya
+120
+Error: RangeError
+3 1
+global outer
+1 2 3 1
+TDZ: Cannot access 'letVar' before initialization
+Error: early is not a function
+2 1 0
+undefined
+function function
+Error: Arrow is not a constructor
+Day 2 complete! (setTimeout wale logs iske baad aate hain)
+var i: 3
+var i: 3
+var i: 3
+let j: 0
+let j: 1
+let j: 2
